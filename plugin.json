@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-evidence",
+  "version": "0.1.0",
+  "description": "Index local videos and review timestamped evidence without remote inference."
+}
