@@ -1,0 +1,6 @@
+{
+  "name": "video-evidence",
+  "version": "0.1.0",
+  "description": "Local timestamped video evidence and coverage review.",
+  "skills": "./skills/"
+}
